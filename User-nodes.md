@@ -1,6 +1,6 @@
 **Design for user ROS nodes**
 
-Related to [rq_core Issue x]() a mechanism is added to the rq_core image which allows the user to add one or more ROS nodes to the rq_core container, without requiring a rebuild of the rq_image.
+Related to [rq_core Issue 76](https://github.com/billmania/roboquest_core/issues/76) a mechanism is added to the rq_core image which allows the user to add one or more ROS nodes to the rq_core container, without requiring a rebuild of the rq_image.
 
 ## Requirements
 
