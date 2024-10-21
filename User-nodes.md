@@ -16,4 +16,4 @@ Related to [rq_core Issue 76](https://github.com/billmania/roboquest_core/issues
 ## Deployment
 
 The Python ROS node is placed on the robot's filesystem in the /opt/persist/nodes directory and must be executable.
-A launch file named user_nodes_launch.py will also be placed in the /opt/persist/nodes directory. It uses the [ROS2 launch file tutorial](https://roboticscasual.com/tutorial-ros2-launch-files-all-you-need-to-know/) as a reference.
+A launch file named user_nodes.launch.py is placed in the /opt/persist/nodes directory. It uses the [ROS2 launch file tutorial](https://roboticscasual.com/tutorial-ros2-launch-files-all-you-need-to-know/) as a reference.
