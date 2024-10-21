@@ -15,4 +15,4 @@ Related to [rq_core Issue 76](https://github.com/billmania/roboquest_core/issues
 
 ## Deployment
 
-The Python ROS node will be placed on the robot's filesystem in the /opt/persist/nodes directory and will include a ROS launch file suitable for inclusion by another launch file.
+The Python ROS node will be placed on the robot's filesystem in the /opt/persist/nodes directory and will include a ROS launch file suitable for inclusion by another launch file, using the [ROS2 launch file tutorial](https://roboticscasual.com/tutorial-ros2-launch-files-all-you-need-to-know/) as a reference.
