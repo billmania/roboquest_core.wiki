@@ -5,7 +5,7 @@ Related to [rq_core Issue 76](https://github.com/billmania/roboquest_core/issues
 ## Requirements
 
 1. The user ROS node is written in Python 3.9
-1. The nodes uses ROS2 Humble
+1. The node uses ROS2 Humble
 1. The node can publish or subscribe to a single topic OR implement a single callable service
 1. The node can use these ROS2 Humble interface types:
     1. UInt8
