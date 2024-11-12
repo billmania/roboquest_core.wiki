@@ -1,0 +1,3 @@
+**Connect to the robot's ROS graph**
+
+Since it's possible to have multiple ROS robots on the same local network, a mechanism is provided to specify with which robot ROS nodes will connect. The mechanism involves setting the value of the environment variable ROS_DOMAIN_ID to a unique integer for each robot. To find the correct integer for your robot, look in the file /opt/updater/updater.log for the most recent entry which contains ROS_DOMAIN_ID.
