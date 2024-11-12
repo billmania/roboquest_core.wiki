@@ -1,5 +1,7 @@
 **Controlling the GPIO pins**
 
+This functionality is implemented in v24 of the rq_core image.
+
 The GPIO pins on the RoboQuest Raspberry Pi HAT are controlled by the ROS framework. There are five pins available and each can be configured as an input or an output. Any pins configured as inputs are continuously polled and their current state made available. For output pins, their state can be set at run-time by the user. The configuration of the pins, as input or output, can be set, repeatedly, at run-time by the user.
 
 ### Available pins
