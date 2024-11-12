@@ -2,6 +2,9 @@ Documents from the rq_core project
 
 # Design documents
 [User nodes](https://github.com/billmania/roboquest_core/wiki/User-nodes)
+
+[I²C communication](https://github.com/billmania/roboquest_core/wiki/I2C-communication)
+
 # Theory of Operation
 
 # User guides
