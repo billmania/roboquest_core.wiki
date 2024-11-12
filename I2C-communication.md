@@ -1,5 +1,6 @@
 **Communicating with external I²C devices**
 
+This design will be implemented in 
 Create a new class named I2CComms. This class will provide a few capabilities:
 
 * initialize and cleanup a bus based on the bus ID
