@@ -10,7 +10,8 @@ There are five pins available. On the HAT they are labeled as:
 * GPIO19
 * GPIO20
 * GPIO26
-Bear in mind that these are BCM numbers, not the physical pin numbers.
+
+Bear in mind these are BCM numbers, not the physical pin numbers on the Raspberry Pi.
 
 ## ROS topics
 
