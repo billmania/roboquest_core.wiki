@@ -2,7 +2,7 @@
 
 This design will be implemented in [rq_core v24](https://github.com/billmania/roboquest_core/labels/v24)
 
-Create a new class named I2CComms. This class will provide a few capabilities:
+Create a new class named RQI2CComms. This class will provide a few capabilities:
 
 * initialize and cleanup a bus based on the bus ID
   * smbus2.SMBus
