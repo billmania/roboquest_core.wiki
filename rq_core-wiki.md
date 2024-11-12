@@ -5,4 +5,5 @@ Documents from the rq_core project
 # Theory of Operation
 
 # User guides
+[Connecting with the robot](https://github.com/billmania/roboquest_core/wiki/Connecting-with-the-robot)
 [GPIO control](https://github.com/billmania/roboquest_core/wiki/GPIO-control)
