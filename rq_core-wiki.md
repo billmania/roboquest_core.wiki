@@ -5,3 +5,4 @@ Documents from the rq_core project
 # Theory of Operation
 
 # User guides
+[GPIO control](https://github.com/billmania/roboquest_core/wiki/GPIO-control)
