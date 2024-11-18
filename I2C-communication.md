@@ -15,10 +15,9 @@ Create a new class named RQI2CComms. This class will provide a few capabilities:
 
 Support for a specific device will be implemented via a few components.
 
-* The directory /opt/persist/i2c
-* A Python module which uses the RQI2CComms class to communicate with the device
-* A configuration file mapping file names in /opt/persist/i2c to the class name for the device
-* A template for the I2C device Python module
+* The directory /opt/persist/i2c, created by the user when installing the Python module(s).
+* One or more Python modules which use the RQI2CComms class to communicate with one or more devices. Each module contains exactly one class. The class name is in the module's file name, ie. /opt/persist/i2c/MyDevice.py contains "class MyDevice".
+* A template for the I2C device Python module, named rq_i2c_template.py
 
 Upon startup of the rq_core container, it will execute the following steps:
 
