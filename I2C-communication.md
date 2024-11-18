@@ -1,4 +1,4 @@
-**Communicating with external I²C devices**
+## Communicating with external I²C devices
 
 This design will be implemented in [rq_core v24](https://github.com/billmania/roboquest_core/labels/v24)
 
@@ -11,7 +11,7 @@ Create a new class named RQI2CComms. This class will provide a few capabilities:
   * write_byte_data
 * read from an I²C device based on bus ID and device ID
 
-**Supporting specific devices**
+## Supporting specific devices
 
 Support for a specific device will be implemented via a few components.
 
@@ -26,3 +26,10 @@ Upon startup of the rq_core container, it will execute the following steps:
 1. copy the files mentioned in the configuration file from /opt/persist/i2c to the container's file space
 1. in the RQManage object, instantiate an object for each class in the configuration
 1. in the RQManage main method's loop, execute each i2c object's run method
+
+## Template design
+
+1. the __init__ method will initialize the object, but not do anything with the I2C bus
+1. the setup method will be executed once, by RQManage, after the I2C bus itself has been initialized
+1. the run_once method will be executed once on each pass through the RQManage loop
+1. the cleanup method will be called once, when the RQManage shutdown process starts and before the I2C bus is shutdown
