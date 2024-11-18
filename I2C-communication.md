@@ -11,7 +11,7 @@ Create a new class named RQI2CComms. This class will provide a few capabilities:
   * write_byte_data
 * read from an I²C device based on bus ID and device ID
 
-** Supporting specific devices **
+**Supporting specific devices**
 
 Support for a specific device will be implemented via a few components.
 
