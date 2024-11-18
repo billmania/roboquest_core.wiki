@@ -11,3 +11,5 @@ Documents from the rq_core project
 [Connecting with the robot](https://github.com/billmania/roboquest_core/wiki/Connecting-with-the-robot)
 
 [GPIO control](https://github.com/billmania/roboquest_core/wiki/GPIO-control)
+
+[I2C devices](https://github.com/billmania/roboquest_core/wiki/I@C-devices)
