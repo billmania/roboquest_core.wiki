@@ -24,7 +24,7 @@ Upon startup of the rq_core container, it will execute the following steps:
 1. read the configuration file /opt/persist/i2c/i2c_configuration.json
 1. copy the files mentioned in the configuration file from /opt/persist/i2c to the container's file space
 1. in the RQManage object, instantiate an object for each class in the configuration
-1. in the RQManage main method's loop, execute each i2c object's run method
+1. in the RQManage main method's loop, execute each i2c object's run_once method
 
 ## Template design
 
