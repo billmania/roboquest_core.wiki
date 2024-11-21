@@ -2,7 +2,7 @@
 
 ## Reserved device IDs
 
-There are two buses available on the Roboquest HAT: 1 and 6. On bus 1, the device ID 64 is reserved. On bus 6, the device ID 83 is reserved.
+There are two buses available on the Roboquest HAT: 1 and 6. On bus 1, the device ID 64 is reserved. On bus 6, the device ID 83 is reserved. Device ID 64 is the servo controller and it's hard-wired to bus 1. Device ID 83 is the motor controller. By default, it's wired to the I2C6 connector for bus 6.
 
 ## Connecting more devices
 
