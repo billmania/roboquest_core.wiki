@@ -4,6 +4,10 @@
 
 There are two buses available on the Roboquest HAT: 1 and 6. On bus 1, the device ID 64 is reserved. On bus 6, the device ID 83 is reserved. Device ID 64 is the servo controller and it's hard-wired to bus 1. Device ID 83 is the motor controller. By default, it's wired to the I2C6 connector for bus 6.
 
+## Electrical power for I2C devices
+
+Both I2C1 and I2C6 include a VCC pin. VCC in I2C1 is always powered when the HAT is powered. VCC in I2C6 is controlled by the set_motors attribute in the Control ROS interface, ie. by using the /control_hat ROS service and assigning the set_motors attribute the value "ON".
+
 ## Connecting more devices
 
 This feature is provided by rq_core v24.
