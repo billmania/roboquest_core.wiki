@@ -12,4 +12,4 @@ Documents from the rq_core project
 
 [GPIO control](https://github.com/billmania/roboquest_core/wiki/GPIO-control)
 
-[I2C devices](https://github.com/billmania/roboquest_core/wiki/I@C-devices)
+[Adding I2C devices](https://github.com/billmania/roboquest_core/wiki/Adding-I2C-devices)
