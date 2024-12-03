@@ -1,4 +1,4 @@
-# Controlling I2C devices
+# Adding I2C devices
 
 ## Reserved device IDs
 
