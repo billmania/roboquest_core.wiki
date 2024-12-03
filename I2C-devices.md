@@ -17,7 +17,7 @@ The default configuration for the robot has the motor controller wired to the I2
 1. Place the file i2c.yaml in /opt/persist/i2c on the robot
 1. Move the motor controller I2C wire to connector I2C1
 
-The contents of the new i2c.yaml file is:
+The content of the new i2c.yaml file is:
 ```
 /**:
   ros__parameters:
