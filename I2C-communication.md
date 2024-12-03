@@ -1,8 +1,8 @@
 ## Communicating with external I²C devices
 
-This design will be implemented in [rq_core v24](https://github.com/billmania/roboquest_core/labels/v24)
+This design is implemented in [rq_core v24](https://github.com/billmania/roboquest_core/labels/v24)
 
-Create a new class named RQI2CComms. This class will provide a few capabilities:
+Create a new class named RQI2CComms. This class provides a few capabilities:
 
 * initialize and cleanup a bus based on the bus ID
   * smbus2.SMBus
