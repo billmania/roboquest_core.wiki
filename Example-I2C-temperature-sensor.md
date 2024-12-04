@@ -12,3 +12,4 @@ As of rq_core v24 it is possible to add I2C devices to the Roboquest application
 1. Run the example ROS node
     1. An example ROS node which reads the MLX90614 temperature sensor and publishes its measurements is [MLX90614_node.py](https://github.com/billmania/roboquest_addons/blob/main/roboquest_addons/MLX90614_node.py). If using the docker container, this node can be run from the command line. If using instead the User node facility, add the node to the launch file **user_nodes.launch.py**.
 1. Integrate the temperature measurements with the Roboquest UI
+    1. The example node **MLX90614.py** publishes a Float32 interface to the **/temperature** topic. See [Adding a ROS node to Roboquest](https://github.com/billmania/roboquest_ui/wiki/Adding-a-ROS-node-to-Roboquest) for instructions to use that Float32 in a Roboquest UI widget.
