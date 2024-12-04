@@ -2,11 +2,13 @@
 
 As of rq_core v24 it is possible to add I2C devices to the Roboquest application. There are several steps required and described in this page.
 
-1. Move the motor controller I2C cable
+1. Move the motor controller I2C cable and adjust the configuration
     1. See [Adding I2C devices](https://github.com/billmania/roboquest_core/wiki/Adding-I2C-devices)
-1. Adjust the Roboquest I2C configuration
-1. Install the needed Python modules
+1. Install the needed Python modules, using only one of the following options
     1. Use a docker container
+        1. See [Dockerfile.roboquest_addons](https://github.com/billmania/roboquest/blob/main/ros2ws/Dockerfile.roboquest_addons). This Dockerfile includes the necessary Python modules for the MLX90614 temperature sensor, but doesn't run anything by default
     1. Use the Roboquest User Node facility
+        1. See [User nodes](https://github.com/billmania/roboquest_core/wiki/User-nodes) for instructions
 1. Run the example ROS node
+    1. An example ROS node which reads the MLX90614 temperature sensor and publishes its measurements is [MLX90614_node.py](https://github.com/billmania/roboquest_addons/blob/main/roboquest_addons/MLX90614_node.py). If using the docker container, this node can be run from the command line. If using instead the User node facility, add the node to the launch file **user_nodes.launch.py**.
 1. Integrate the temperature measurements with the Roboquest UI
