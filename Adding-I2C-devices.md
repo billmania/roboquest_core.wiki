@@ -10,7 +10,7 @@ Both I2C1 and I2C6 include a VCC pin. VCC in I2C1 is always powered when the HAT
 
 ## Connecting more devices
 
-This feature is provided by rq_core v24.
+This feature is provided by rq_core v24. There is a [list](https://github.com/billmania/roboquest_addons/issues/5) of sample devices.
 
 The default configuration for the robot has the motor controller wired to the I2C6 connector on the HAT. In order to add more I2C devices, the motor controller cable must first be moved over to the I2C1 connector on the HAT, in order to free the I2C6 connector and bus for the new devices. Two changes are required to make this happen:
 
