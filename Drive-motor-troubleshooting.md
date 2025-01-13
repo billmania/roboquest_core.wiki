@@ -15,4 +15,19 @@ How to either prove the functionality of the drive motors or confirm the drive s
 
     If one or more lamps are not illuminated, use a multimeter to confirm voltage on the HAT's VIN 15V MAX terminals. Confirm the polarity is correct. Return to step 1.
 
-8. 
+8. Using the Roboquest browser UI, set the drive motors to OFF
+9. Use a multimeter to verify the motor controller DC IN terminals have at least 12 VDC and the polarity is correct
+10. Verify the motor controller I2C device 0x53 appears on the Raspberry Pi.
+
+     Use the following commands
+```
+ssh <robot IP>
+i2cdetect -a -y 6
+```
+
+11. Using the Roboquest browser UI, set the drive motors to ON
+12. Verify the HAT I2C lamp for the motors is illuminated
+13. Verify the lamp on the motor controller board is illuminated.
+14. Verify the lamp on each motor is illuminated
+15. Use the RQ UI joystick widget to move the drive motors
+16. Verify both motors spin
