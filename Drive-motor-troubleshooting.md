@@ -29,5 +29,15 @@ i2cdetect -a -y 6
 12. Verify the HAT I2C lamp for the motors is illuminated
 13. Verify the lamp on the motor controller board is illuminated.
 14. Verify the lamp on each motor is illuminated
-15. Use the RQ UI joystick widget to move the drive motors
-16. Verify both motors spin
+15. With the drive motors still set to ON, close the RQ UI browser tab
+16. Manually command the motors directly, bypassing the RQ UI
+
+    Use the following commands, one at a time
+```
+ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":50}}}'
+ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":0}}}'
+```
+
+17. Reconnect the browser to the RQ UI
+18. Use the RQ UI joystick widget to move the drive motors
+19. Verify both motors spin
