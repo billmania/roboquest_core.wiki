@@ -34,10 +34,18 @@ i2cdetect -a -y 6
 
     Use the following commands, one at a time
 ```
+ssh <robot IP>
+grep ROS_DOMAIN_ID /opt/updater/updater.log        # save the numerical ID
+docker exec -it rq_core /bin/bash
+source /opt/ros/humble/setup.bash
+source install/setup.bash
+export ROS_DOMAIN_ID=<ID>
+
 ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":50}}}'
+# verify the tracks are both spinning forward
 ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":0}}}'
 ```
 
 17. Reconnect the browser to the RQ UI
-18. Use the RQ UI joystick widget to move the drive motors
-19. Verify both motors spin
+18. Use the RQ UI joystick widget to spin the drive motors
+19. Verify each track spins in the correct direction
