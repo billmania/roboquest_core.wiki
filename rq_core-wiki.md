@@ -18,4 +18,4 @@ Documents from the rq_core project
 
 # Troubleshooting
 
-[Drive motors](https://github.com/billmania/roboquest_core/wiki/Drive_motor_troubleshooting)
+[Drive motors](https://github.com/billmania/roboquest_core/wiki/Drive-motor-troubleshooting)
