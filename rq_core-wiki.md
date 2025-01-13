@@ -15,3 +15,7 @@ Documents from the rq_core project
 [Adding I2C devices](https://github.com/billmania/roboquest_core/wiki/Adding-I2C-devices)
 
 [Example I2C temperature sensor](https://github.com/billmania/roboquest_core/wiki/Example-I2C-temperature-sensor)
+
+# Troubleshooting
+
+[Drive motors](https://github.com/billmania/roboquest_core/wiki/Drive_motor_troubleshooting)
