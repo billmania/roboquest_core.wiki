@@ -45,6 +45,7 @@ ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":
 # verify the tracks are both spinning forward
 ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":0}}}'
 ```
+    If one or both tracks are spinning in reverse, shutdown the robot, remove power, and change DIP switch 1 and/or 2 on the motor controller board, as appropriate. Connect and power and start the robot. Return to step 1.
 
 17. Reconnect the browser to the RQ UI
 18. Use the RQ UI joystick widget to spin the drive motors
