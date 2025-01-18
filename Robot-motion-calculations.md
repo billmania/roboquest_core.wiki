@@ -11,6 +11,7 @@
 * RPM_TO_TPS = 1.25
 * SR - radius of the drive sprocket in meters
 * TL - length of the drive track in meters
+* TS - distance between the centers of the two tracks in meters
 
 ## Linear velocity
 
@@ -21,3 +22,5 @@
 5. sRPM * 1.25 = drive motor encoder ticks per second
 
 ## Angular velocity
+
+1. 
