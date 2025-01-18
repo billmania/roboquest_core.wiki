@@ -5,7 +5,7 @@
 * positive Y axis is to the robot's left, in the horizontal plane
 * positive Z axis is up, from the XY plane
 * linear velocity LV in signed meters per second
-* angular velocity AV in signed radians per second, positive turns are about the Z axis, from the positive X toward the positive Y
+* angular velocity AV in signed radians per second, positive turns are about the Z axis, from the positive X toward the positive Y, both forward and reverse
 
 ## Constants
 * RT = 1.25 - convert a motor output RPM to ticks per second
