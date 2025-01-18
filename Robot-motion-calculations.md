@@ -22,6 +22,8 @@
 3. mM / TL = track revolutions per minute trM
 4. trM / scm = linear velocity sprocket revolutions per minute lsRPM
 
+LV * 60 / TL / scm = lsRPM
+
 ## Angular velocity
 
 1. 2 * PI * SR = sprocket circumference in meters scm
