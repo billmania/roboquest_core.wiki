@@ -31,7 +31,7 @@
 5. amM / TL = track revolutions per minute trM (ignoring slip)
 6. trM / scm = angular velocity sprocket revolutions per minute asRPM
 
-AV * 60 * AR / TL /scm = asRPM
+AV * 60 * AR / TL / scm = asRPM
 
 ## Combined motor command
 
