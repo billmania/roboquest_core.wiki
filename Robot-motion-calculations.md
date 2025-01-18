@@ -26,7 +26,7 @@
 
 1. 2 * PI * SR = sprocket circumference in meters scm
 2. AV * 60 = radians per minute rM
-3. rM * TS = angular velocity in meters per minute amM
+3. rM * (TS / 2) = angular velocity in meters per minute amM
 4. amM / TL = track revolutions per minute trM (ignoring slip)
 5. trM / scm = angular velocity sprocket revolutions per minute asRPM
 
