@@ -5,6 +5,8 @@ Documents from the rq_core project
 
 [I²C communication](https://github.com/billmania/roboquest_core/wiki/I2C-communication)
 
+[Robot motion calculations](https://github.com/billmania/roboquest_core/wiki/robot-motion/Robot-motion-calculations)
+
 # Theory of Operation
 
 # User guides
