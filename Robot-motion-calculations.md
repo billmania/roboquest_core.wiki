@@ -25,10 +25,13 @@
 ## Angular velocity
 
 1. 2 * PI * SR = sprocket circumference in meters scm
-2. AV * 60 = radians per minute rM
-3. rM * (TS / 2) = angular velocity in meters per minute amM
-4. amM / TL = track revolutions per minute trM (ignoring slip)
-5. trM / scm = angular velocity sprocket revolutions per minute asRPM
+2. TS / 2 = angular radius AR
+3. AV * 60 = radians per minute rM
+4. rM * (TS / 2) = angular velocity in meters per minute amM
+5. amM / TL = track revolutions per minute trM (ignoring slip)
+6. trM / scm = angular velocity sprocket revolutions per minute asRPM
+
+AV * 60 * AR / TL /scm = asRPM
 
 ## Combined motor command
 
