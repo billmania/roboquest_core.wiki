@@ -8,19 +8,30 @@
 * angular velocity AV in signed radians per second, positive turns are about the Z axis, from the positive X toward the positive Y
 
 ## Constants
-* RPM_TO_TPS = 1.25
+* RT = 1.25 - convert a motor output RPM to ticks per second
 * SR - radius of the drive sprocket in meters
 * TL - length of the drive track in meters
 * TS - distance between the centers of the two tracks in meters
+* LRPM - RPM for the left motor
+* RRPM - RPM for the right motor
 
 ## Linear velocity
 
 1. 2 * PI * SR = sprocket circumference in meters scm
 2. LV * 60 = meters per minute mM
 3. mM / TL = track revolutions per minute trM
-4. trM / scm = sprocket revolutions per minute sRPM
-5. sRPM * 1.25 = drive motor encoder ticks per second
+4. trM / scm = linear velocity sprocket revolutions per minute lsRPM
 
 ## Angular velocity
 
-1. 
+1. AV * 60 = radians per minute rM
+2. rM * TS = angular velocity in meters per minute amM
+3. amM / TL = track revolutions per minute trM (ignoring slip)
+4. trM / scm = angular velocity sprocket revolutions per minute asRPM
+
+## Combined motor command
+
+1. LRPM = lsRPM - asRPM
+2. RRPM = lsRPM + asRPM
+3. LTPS = LRPM * RT
+4. RTPS = RRPM * RT
