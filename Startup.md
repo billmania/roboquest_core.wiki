@@ -6,8 +6,6 @@ The Roboquest system is started either by applying electrical power to an unpowe
 
 See [Shutdown](https://github.com/billmania/roboquest_core/wiki/Shutdown)
 
-If the robot's battery is depleted, or the large power rocker switch is opened, or if the battery is disconnected, while the robot is powered, that will prevent a clean shutdown.
-
 ## Log file examples
 
 Status and information about the Roboquest system is written to a persistent log file on the robot. Some limited information is written to the display on the robot.
