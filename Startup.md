@@ -28,3 +28,20 @@ When the robot was previously cleanly shutdown and then power is applied, the lo
 2025-03-07 10:03:51,562 WARNING RuntimeError with event_detected
 2025-03-07 10:03:51,563 WARNING  GPIO.getmode(): None
 ```
+
+## Robot display examples
+
+For a brief period, after a clean shutdown and when the robot has a stable Internet connection, the following appears on the robot's display:
+
+```
+updater.py ###
+Checking Internet
+c:### u:###
+IP:###.###.###.###
+starting RoboQuest
+Starting containers
+```
+
+"c" is the version of the rq_core image and "u" is the version of the rq_ui image installed on the robot. When the version is shown as "NA" that indicates the image isn't present on the robot.
+
+"IP" is the robot's currently assigned IP address. If it's 127.0.0.1, the robot isn't currently connected to any network.
