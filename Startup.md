@@ -1,5 +1,7 @@
 # Theory of Operation - Startup
 
+Requires updater.py v18.
+
 The Roboquest system is started either by applying electrical power to an unpowered robot OR by issuing a Reboot command via the browser user interface.
 
 ## How to perform a clean shutdown
