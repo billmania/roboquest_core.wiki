@@ -4,6 +4,8 @@ There are three ways to perform a clean shutdown of the robot.
 
 The first is to depress and hold the small power button on the back side of the robot. The second is to use the shutdown button in the configuration settings of the browser UI. Lastly, the reboot button in the configuration settings causes a clean shutdown, followed immediately by an automatic startup.
 
+If the robot's battery is depleted, or the large power rocker switch is opened, or if the battery is disconnected, while the robot is powered, that will prevent a clean shutdown.
+
 ## Using the browser UI shutdown button in the configuration setting will cause these entries in the log file:
 
 ```
