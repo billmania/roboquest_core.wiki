@@ -2,6 +2,12 @@
 
 The Roboquest system is started either by applying electrical power to an unpowered robot OR by issuing a Reboot command via the browser user interface.
 
+## How to perform a clean shutdown
+
+To properly (cleanly) shutdown the robot, there are two options. The first is the depress and hold the small power button on the back side of the robot. The second is the use the SHUTDOWN option in the browser UI.
+
+If the robot's battery is depleted, or the large power rocker switch is opened, or if the battery is disconnected, while the robot is powered, that will prevent a clean shutdown.
+
 ## Log file examples
 
 Status and information about the Roboquest system is written to a persistent log file on the robot. Some limited information is written to the display on the robot.
