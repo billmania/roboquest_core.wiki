@@ -4,7 +4,7 @@ The Roboquest system is started either by applying electrical power to an unpowe
 
 ## How to perform a clean shutdown
 
-To properly (cleanly) shutdown the robot, there are two options. The first is the depress and hold the small power button on the back side of the robot. The second is the use the shutdown button in the configuration settings of the browser UI.
+See [Shutdown](https://github.com/billmania/roboquest_core/wiki/Shutdown)
 
 If the robot's battery is depleted, or the large power rocker switch is opened, or if the battery is disconnected, while the robot is powered, that will prevent a clean shutdown.
 
