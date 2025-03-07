@@ -11,6 +11,8 @@ Documents from the rq_core project
 
 [Startup](https://github.com/billmania/roboquest_core/wiki/Startup)
 
+[Shutdown](https://github.com/billmania/roboquest_core/wiki/Shutdown)
+
 # User guides
 [Connecting with the robot](https://github.com/billmania/roboquest_core/wiki/Connecting-with-the-robot)
 
