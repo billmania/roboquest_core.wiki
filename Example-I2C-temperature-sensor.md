@@ -11,11 +11,7 @@ These instructions and functionality are intended not as a turnkey implementatio
 1. Move the motor controller I2C cable and adjust the configuration
     1. See [Adding I2C devices](https://github.com/billmania/roboquest_core/wiki/Adding-I2C-devices)
 1. Install the needed Python modules, using only one of the following options
-    1. Use the roboquest_addons docker container if the user node requires Python modules which are not part of the rq_core container.
-        1. See [Dockerfile.roboquest_addons](https://github.com/billmania/roboquest/blob/main/ros2ws/Dockerfile.roboquest_addons). This Dockerfile includes the necessary Python modules for the MLX90614 temperature sensor, but doesn't run anything by default
-        1. Use [dstart.sh](https://github.com/billmania/roboquest_addons/blob/main/scripts/dstart.sh) to start the rq_addons container on the robot. The environment variable ROS_DOMAIN_ID must be adjusted to match your robot.
-        1. **source /opt/ros/humble/setup.bash**
-        1. **source /usr/src/venv/bin/activate**
+    1. Use the [roboquest_addons container](https://github.com/billmania/roboquest_addons/wiki/Using-the-rq_addons-container) if the user node requires Python modules which are not part of the rq_core container.
     1. Use the Roboquest User Node facility
         1. See [User nodes](https://github.com/billmania/roboquest_core/wiki/User-nodes) for instructions
 1. Run the example ROS node
