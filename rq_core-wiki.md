@@ -26,4 +26,6 @@ Documents from the rq_core project
 
 # Troubleshooting
 
+[A troubleshooting terminal](https://github.com/billmania/roboquest_core/wiki/Terminal-for-troubleshooting)
+
 [Drive motors](https://github.com/billmania/roboquest_core/wiki/Drive-motor-troubleshooting)
