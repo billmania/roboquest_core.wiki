@@ -1,20 +1,32 @@
 # Setup and use a dedicated terminal
-In order to efficiently troubleshooting operating system, network, and application software issues on a Roboquest robot, it's helpful to have a dedicated tool prepared. This tool will have all the useful network and console connectivity. It will also have the suite of software tools useful for troubleshooting the application software.
+In order to efficiently troubleshoot operating system, network, and application software issues on a Roboquest robot, it's necessary to have a dedicated tool available. This tool will have all the useful network and console connectivity. It will also have the suite of software tools needed for troubleshooting the application software.
 
 ## Hardware setup
 
-The object for the hardware is to be as inexpensive and familiar as possible. Both the students and the instructors should be able to build and then use one of these terminals with their own robot.
+The object for the hardware is to be as inexpensive and familiar as possible. It will be an ubuntu system, with which many of the students and instructors will be unfamiliar. Both the students and the instructors should be able to build and then use one of these terminals with their own robot(s).
 
 The hardware required for the terminal is as follows:
 
-* Raspberry Pi 4B computer
-* 5 VDC 3.0 Amp power supply for the RaspPi
-* the highest quality microSD card you can afford, with at least 32 GB of space
-* USB keyboard
-* HDMI monitor with Raspberry Pi 4B HDMI cable
-* USB-to-FTDI device with USB cable and at least three 0.1 inch cables
-* Ethernet RJ45 patch cable
+* Small footprint portable Intel- or AMD-based computer
+  * at least 4 GB RAM
+  * NVMe or other solid-state disk device
+  * at least 32 GB of disk space
+  * two RJ-45 wired Ethernet interfaces
+  * one 802.11 abn WiFi interface
+  * at least four USB3.X interfaces
+  * one full-size HDMI interface
+* USB-to-FTDI device
+  * USB cable
+  * at least Gnd, Tx, Rx, and Vcc
+  * capable of supplying 3.3 and 5 VDC
+  * at least four 0.1 inch jumper cables
+* Ethernet RJ45 patch cable, one meter
+* Ethernet RJ45 patch cable, three meter
+* USB3.X microSD card reader/writer
 
 ## OS installation and configuration
+* ubuntu OS
+* ZeroTier VPN
 
 ## ROS software installation
+* ROS Humble Desktop
