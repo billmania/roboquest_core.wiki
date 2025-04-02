@@ -34,9 +34,9 @@ The hardware required for the terminal is as follows:
   1. Reboot the computer after installation is complete
   1. Don't upgrade to ubuntu 24
   1. Upgrade the ubuntu packages
-  1. install minicom
+  1. install minicom and openssh-server
+  1. set ssh port to 2468
   1. add the user "bill"
-
 
 ### ZeroTier VPN
   1. install ZeroTier client and connect to the Roboquest Troubleshooting network 9f77fc393ef87c55
