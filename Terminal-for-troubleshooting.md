@@ -25,9 +25,17 @@ The hardware required for the terminal is as follows:
 * USB3.X microSD card reader/writer
 
 ## OS installation and configuration
-* ubuntu OS
+### ubuntu OS
   The robot Raspberry Pi 4B uses Debian 11 Bullseye, but the Roboquest application software requires ubuntu 22.04 jammy
-* ZeroTier VPN, with a dedicated Roboquest Troubleshooting network
+  1. Install ubuntu 22.04 Jammy, either to the whole disk or as a dual-boot option
+      1. Select the minimal desktop installation
+      1. Create the user "roboquest"
+      1. Install the third party components
+  1. Reboot the computer after installation is complete
+  1. Don't upgrade to ubuntu 24
+  1. Upgrade the ubuntu 22 packages
+
+### ZeroTier VPN, with a dedicated Roboquest Troubleshooting network
 
 ## ROS software installation
 * ROS2 Humble Desktop
