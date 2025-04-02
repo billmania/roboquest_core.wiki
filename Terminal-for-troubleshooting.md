@@ -33,12 +33,13 @@ The hardware required for the terminal is as follows:
       1. Install the third party components
   1. Reboot the computer after installation is complete
   1. Don't upgrade to ubuntu 24
-  1. Upgrade the ubuntu 22 packages
+  1. Upgrade the ubuntu packages
   1. install minicom
+  1. add the user "bill"
 
 
 ### ZeroTier VPN
-  1. install ZeroTier client and connect to the Roboquest Troubleshooting network
+  1. install ZeroTier client and connect to the Roboquest Troubleshooting network 9f77fc393ef87c55
 
 ## ROS software installation
   1. Install ROS2 Humble Desktop
