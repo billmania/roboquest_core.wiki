@@ -26,7 +26,7 @@ The hardware required for the terminal is as follows:
 
 ## OS installation and configuration
 * ubuntu OS
-* ZeroTier VPN
+* ZeroTier VPN, with a dedicated Roboquest Troubleshooting network
 
 ## ROS software installation
 * ROS Humble Desktop
