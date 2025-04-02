@@ -26,7 +26,8 @@ The hardware required for the terminal is as follows:
 
 ## OS installation and configuration
 * ubuntu OS
+  The robot Raspberry Pi 4B uses Debian 11 Bullseye, but the Roboquest application software requires ubuntu 22.04 jammy
 * ZeroTier VPN, with a dedicated Roboquest Troubleshooting network
 
 ## ROS software installation
-* ROS Humble Desktop
+* ROS2 Humble Desktop
