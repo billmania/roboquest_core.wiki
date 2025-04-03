@@ -38,6 +38,7 @@ The hardware required for the terminal is as follows:
   1. set ssh port to 2468
   1. add the user "bill"
   1. add "roboquest" to the groups: dialout, tty, and video
+  1. use nmtui to assign intuitive names to the wired Ethernet interfaces
 
 ### ZeroTier VPN
   1. install ZeroTier client and connect to the Roboquest Troubleshooting network 9f77fc393ef87c55
