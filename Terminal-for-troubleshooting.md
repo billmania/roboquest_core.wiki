@@ -38,6 +38,10 @@ The hardware required for the terminal is as follows:
   1. set ssh port to 2468
   1. add the user "bill"
   1. add "roboquest" to the groups: dialout, tty, and video
+
+### Network configuration
+The terminal is configured to connect via a wired Ethernet interface to an Internet-connected router. That will enable connectivity with the ZeroTier VPN. The terminal will have a second wired Ethernet interface which will be used to connect with the robot's Raspberry Pi.
+
   1. use nmtui to assign intuitive names to the wired Ethernet interfaces
 
 ### ZeroTier VPN
