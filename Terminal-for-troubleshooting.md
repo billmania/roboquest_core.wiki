@@ -40,7 +40,6 @@ KERNEL=="ttyUSB[0-9]*", ATTRS{serial}=="*", ATTRS{idVendor}=="0403", ATTRS{idPro
 ```
   1. install minicom, curl, and openssh-server
   1. set ssh port to 2468
-  1. add the user "bill"
   1. add "roboquest" to the groups: dialout, tty, and video
 
 ### Network configuration
