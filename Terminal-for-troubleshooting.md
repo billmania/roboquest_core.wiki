@@ -34,6 +34,10 @@ The hardware required for the terminal is as follows:
   1. Reboot the computer after installation is complete
   1. Don't upgrade to ubuntu 24
   1. Upgrade the ubuntu packages
+  1. add udev rules for USB-to-FTDI
+```
+KERNEL=="ttyUSB[0-9]*", ATTRS{serial}=="*", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="console_port", MODE="0666"
+```
   1. install minicom and openssh-server
   1. set ssh port to 2468
   1. add the user "bill"
