@@ -38,7 +38,7 @@ The hardware required for the terminal is as follows:
 ```
 KERNEL=="ttyUSB[0-9]*", ATTRS{serial}=="*", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="console_port", MODE="0666"
 ```
-  1. install minicom and openssh-server
+  1. install minicom, curl, and openssh-server
   1. set ssh port to 2468
   1. add the user "bill"
   1. add "roboquest" to the groups: dialout, tty, and video
