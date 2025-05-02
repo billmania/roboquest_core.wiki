@@ -1,0 +1,22 @@
+# Hardware verification
+1. Is the microSD fully seated
+1. Are the power supply and battery connected to the Charger board
+1. Is the power supply connected to a live outlet
+1. Is the HAT's VIN 15V Max terminal block connected to the Charger board's 12V OUT and GND terminals
+1. Is the polarity correct on the Charger board and the HAT
+1. Is the RQ Terminal USB-to-FTDI connected to the GND, Tx, and Rx on the HAT's UART0 pins
+1. Is the USB-to-FTDI connected to the RQ Terminal
+
+# Apply power
+1. Start the terminal program on the RQ Terminal
+    1. **minicom**
+1. Arrange the robot so you can see the HAT UI display and reach the buttons
+1. Close the rocker switch
+1. Confirm the Charger board's EXTERNAL POWER and CHARGER STATE lamps light
+1. Confirm the EXTERNAL POWER lamp remains illuminated
+1. Click the HAT POWER button
+1. Verify the HAT's 5V and 3.3V lamps light immediately and remain illuminated
+1. As soon as the HAT UI display shows screen 1
+    1. Verify the HAT's PI 5V lamp lights and remains illuminated
+    1. Switch the HAT UI display to screen 4
+1. Watch the serial console output in the terminal window
