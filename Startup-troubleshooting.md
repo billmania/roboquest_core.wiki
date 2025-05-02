@@ -25,3 +25,4 @@
 1. Watch what's written to the HAT UI display screen 4
 1. Watch the serial console output in the terminal window
     1. the OS requires at least 46 seconds to complete the boot process
+    1. when the OS is online, the console will display **Debian GNU/Linux 11 rq-XXXX ttyS0**
