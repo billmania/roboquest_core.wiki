@@ -24,3 +24,4 @@
     1. Switch the HAT UI display to screen 4
 1. Watch what's written to the HAT UI display screen 4
 1. Watch the serial console output in the terminal window
+    1. the OS requires at least 46 seconds to complete the boot process
