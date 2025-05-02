@@ -12,12 +12,12 @@
     1. **minicom**
 1. Arrange the robot so you can see the HAT UI display and reach the buttons
 1. Close the rocker switch
-1. Confirm the Charger board's EXTERNAL POWER and CHARGER STATE lamps light
-1. Confirm the EXTERNAL POWER lamp remains illuminated
+1. Confirm the Charger board's EXTERNAL POWER and CHARGER STATE lamps light and remain illuminated
+1. Confirm at least 12V on the HAT's VIN 15V Max terminal
 1. Click the HAT POWER button
 1. Verify the HAT's 5V and 3.3V lamps light immediately and remain illuminated
 1. As soon as the HAT UI display shows screen 1
-    1. Verify the HAT's PI 5V lamp lights and remains illuminated
+    1. Verify the HAT's PI 5V lamp lights within 5 seconds and remains illuminated
     1. Switch the HAT UI display to screen 4
 1. Watch what's written to the HAT UI display screen 4
 1. Watch the serial console output in the terminal window
