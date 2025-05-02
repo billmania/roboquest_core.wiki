@@ -6,6 +6,9 @@
 1. Is the polarity correct on the Charger board and the HAT
 1. Is the RQ Terminal USB-to-FTDI connected to the GND, Tx, and Rx on the HAT's UART0 pins
 1. Is the USB-to-FTDI connected to the RQ Terminal
+    1. GND - GND
+    1. Tx - Rx
+    1. Rx - Tx
 
 # Apply power
 1. Start the terminal program on the RQ Terminal
