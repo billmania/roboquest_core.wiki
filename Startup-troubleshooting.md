@@ -19,4 +19,5 @@
 1. As soon as the HAT UI display shows screen 1
     1. Verify the HAT's PI 5V lamp lights and remains illuminated
     1. Switch the HAT UI display to screen 4
+1. Watch what's written to the HAT UI display screen 4
 1. Watch the serial console output in the terminal window
