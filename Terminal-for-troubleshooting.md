@@ -34,7 +34,7 @@ The hardware required for the terminal is as follows:
   1. Reboot the computer after installation is complete
   1. Don't upgrade to ubuntu 24
   1. Upgrade the ubuntu packages
-  1. add udev rules for USB-to-FTDI
+  1. add udev rules for USB-to-FTDI in the file /etc/udev/rqterminal.conf
 ```
 KERNEL=="ttyUSB[0-9]*", ATTRS{serial}=="*", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="console_port", MODE="0666"
 ```
