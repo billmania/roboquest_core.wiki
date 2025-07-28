@@ -38,9 +38,9 @@ The hardware required for the terminal is as follows:
 ```
 KERNEL=="ttyUSB[0-9]*", ATTRS{serial}=="*", ATTRS{idVendor}=="0403", ATTRS{idProduct}=="6001", SYMLINK+="console_port", MODE="0666"
 ```
-  1. install minicom, curl, and openssh-server
-  1. set ssh port to 2468
-  1. add "roboquest" to the groups: dialout, tty, and video
+  1. install minicom, curl, and openssh-server using apt-get
+  1. set ssh port to 2468 in /etc/ssh/sshd_config
+  1. add "roboquest" to the groups: dialout, tty, and video in the file /etc/group
 
 ### Network configuration
 The terminal is configured to connect via a wired Ethernet interface to an Internet-connected router. That will enable connectivity with the ZeroTier VPN. The terminal will have a second wired Ethernet interface which will be used to connect with the robot's Raspberry Pi.
