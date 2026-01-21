@@ -22,8 +22,6 @@ Documents from the rq_core project
 
 [Example I2C temperature sensor](https://github.com/billmania/roboquest_core/wiki/Example-I2C-temperature-sensor)
 
-[Using rq_addons container](https://github.com/billmania/roboquest_addons/wiki/Using-the-rq_addons-container)
-
 # Troubleshooting
 
 [A troubleshooting terminal](https://github.com/billmania/roboquest_core/wiki/Terminal-for-troubleshooting)
