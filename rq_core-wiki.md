@@ -43,6 +43,6 @@ Documents from the rq_core project
 
     User guides for the browser User Interface components.
 
-* [rw_addons](https://github.com/billmania/roboquest_addons/wiki/rq_addons-wiki)
+* [rq_addons](https://github.com/billmania/roboquest_addons/wiki/rq_addons-wiki)
 
     How to add student-written components to the Roboquest software.
