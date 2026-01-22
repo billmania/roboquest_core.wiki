@@ -30,7 +30,7 @@ Documents from the rq_core project
 
 [Drive motors](https://github.com/billmania/roboquest_core/wiki/Drive-motor-troubleshooting)
 
-## Other wikis
+# Other wikis
 * [Roboquest releasing and versioning](https://github.com/billmania/roboquest/wiki/roboquest-wiki)
 
     Intended for building and releasing the Roboquest software.
