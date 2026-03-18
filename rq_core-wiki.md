@@ -30,7 +30,7 @@ Documents from the rq_core project
 
 [Drive motors](https://github.com/billmania/roboquest_core/wiki/Drive-motor-troubleshooting)
 
-[Multiple host communication](https://github.com/billmania/roboquest_core/wiki/Multiple-host-communication-troubleshooting)
+[Multiple host communication](https://github.com/billmania/roboquest_core/wiki/Multiple-host-communication)
 
 # Other wikis
 * [Roboquest releasing and versioning](https://github.com/billmania/roboquest/wiki/roboquest-wiki)
