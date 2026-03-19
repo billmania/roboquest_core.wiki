@@ -11,7 +11,7 @@ ROS2 uses DDS (Data Distribution Service) for discovery and communication. Here'
 - Verify they can ping each other by IP
 - Verify multicast works: `ping 239.255.0.1`
   - this requires a ROS Humble node running on the network
-  - `ip route show | grep 239` to verify a route for multicast traffic
+  - `ip mroute show` to verify a route for multicast traffic
   - try the ubuntu package `omping`
 - Check that the NIC being used is the one on the shared subnet (not loopback, not a Docker bridge, not VPN tun interface)
 - Firewall: UDP ports 7400–7500 must be open bidirectionally (DDS discovery uses 7400 for SPDP). Also TCP/UDP for user traffic, typically 7412+ depending on participant count
