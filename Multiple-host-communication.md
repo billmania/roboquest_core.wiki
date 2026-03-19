@@ -6,7 +6,7 @@ For example, *ros2 topic list* on one host doesn't see the topics published from
 
 ## More background
 
-[ROS2 networking](https://docs.clearpathrobotics.com/docs/ros/networking/overview)
+[ROS2 network troubleshooting](https://docs.clearpathrobotics.com/docs/ros/networking/network_troubleshooting/overview)
 
 ROS2 uses DDS (Data Distribution Service) for discovery and communication. Here's the systematic checklist for cross-host discovery. work through the steps in order.
 
