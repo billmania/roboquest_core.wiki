@@ -23,22 +23,11 @@ ros2 topic pub -r 1 -n troubleshoot /troubleshoot std_msgs/msg/String '{"data":"
 
 - On each of the robot and RQ-Terminal, delete any duplicate routes
 - Verify they can ping each other by IP
-- Verify multicast works: `ping 239.255.0.1`
-  - this requires a ROS Humble node running on the network
-  - `ip mroute show` to verify a route for multicast traffic
-  - try the ubuntu package `omping`
-- Check that the NIC being used is the one on the shared subnet (not loopback, not a Docker bridge, not VPN tun interface)
+- Verify the ubuntu package **ros-humble-ros2multicast** is installed
+- Verify multicast works bidrectionally between two  hosts
+  - `ros2 multicast receive`
+  - `ros2 multicast send`
 - Firewall: UDP ports 7400–7500 must be open bidirectionally (DDS discovery uses 7400 for SPDP). Also TCP/UDP for user traffic, typically 7412+ depending on participant count
-
-## 2. ROS_DOMAIN_ID Must Match
-
-```bash
-echo $ROS_DOMAIN_ID
-```
-Default is 0 if unset, but if one host has it set and the other doesn't, they won't find each other. Set explicitly on both:
-```bash
-export ROS_DOMAIN_ID=0
-```
 
 ## 3. RMW Implementation Must Match
 
