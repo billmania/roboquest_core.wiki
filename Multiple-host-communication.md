@@ -29,6 +29,11 @@ ros2 topic pub -r 1 -n troubleshoot /troubleshoot std_msgs/msg/String '{"data":"
   - `ros2 multicast send`
 - Firewall: UDP ports 7400–7500 must be open bidirectionally (DDS discovery uses 7400 for SPDP). Also TCP/UDP for user traffic, typically 7412+ depending on participant count
 
+## 2. Display topics with rqt on the RQ-Terminal
+1. ssh -p 2468 -X roboquest@<RQTerminal ip>
+1. source /opt/ros/humble/setup.bash
+1. export ROS_DOMAIN_ID=99
+1. rqt # requires ubuntu package **ros-humble-rqt-gui**
 ## 3. RMW Implementation Must Match
 
 ```bash
