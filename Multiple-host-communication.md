@@ -2,9 +2,9 @@
 
 For example, *ros2 topic list* on one host doesn't see the topics published from a different host. Another is *rqt_image_view* doesn't display camera frames published from a different host.
 
-ROS2 uses DDS (Data Distribution Service) for discovery and communication. Here's the systematic checklist for cross-host discovery:
+ROS2 uses DDS (Data Distribution Service) for discovery and communication. Here's the systematic checklist for cross-host discovery. work through the steps in order.
 
-## 1. Network Layer (Most Common Culprit)
+## 1. Network Layer
 
 **Both hosts must be on the same subnet with multicast enabled.**
 
