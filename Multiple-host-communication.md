@@ -10,6 +10,10 @@ For example, *ros2 topic list* on one host doesn't see the topics published from
 
 ROS2 uses DDS (Data Distribution Service) for discovery and communication. Here's the systematic checklist for cross-host discovery. work through the steps in order.
 
+
+## 0. Setup a test publisher
+- `ros2 topic pub -r 1 -n troubleshoot /troubleshoot std_msgs/msg/String '{"data":"troubleshooting"}'`
+
 ## 1. Network Layer
 
 **Both hosts must be on the same subnet with multicast enabled.**
