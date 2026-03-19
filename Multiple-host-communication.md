@@ -24,6 +24,9 @@ ros2 topic pub -r 1 -n troubleshoot /troubleshoot std_msgs/msg/String '{"data":"
 - Verify multicast works bidrectionally between two  hosts
   - `ros2 multicast receive`
   - `ros2 multicast send`
+  - if the ros2 test fails, install the ubuntu package **sockperf** and then try:
+    - on the robot `sockperf server -i 224.18.7.81 -p 5001`
+    - on the Terminal `sockperf ping-pong -i 224.18.7.81 -p 5001 -m 16384 -t 10 --pps=max`
 - Firewall: UDP ports 7400–7500 must be open bidirectionally (DDS discovery uses 7400 for SPDP). Also TCP/UDP for user traffic, typically 7412+ depending on participant count
 
 ## 2. Display topics with rqt on the RQ-Terminal
