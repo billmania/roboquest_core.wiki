@@ -11,13 +11,17 @@ For example, *ros2 topic list* on one host doesn't see the topics published from
 ROS2 uses DDS (Data Distribution Service) for discovery and communication. Here's the systematic checklist for cross-host discovery. work through the steps in order.
 
 
-## 0. Setup a test publisher
-- `ros2 topic pub -r 1 -n troubleshoot /troubleshoot std_msgs/msg/String '{"data":"troubleshooting"}'`
+## 0. Setup a test publisher on the robot
+```
+export ROS_DOMAIN_ID=99
+ros2 topic pub -r 1 -n troubleshoot /troubleshoot std_msgs/msg/String '{"data":"troubleshooting"}'
+```
 
 ## 1. Network Layer
 
 **Both hosts must be on the same subnet with multicast enabled.**
 
+- On each of the robot and RQ-Terminal, delete any duplicate routes
 - Verify they can ping each other by IP
 - Verify multicast works: `ping 239.255.0.1`
   - this requires a ROS Humble node running on the network
