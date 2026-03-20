@@ -28,7 +28,8 @@ ros2 topic pub -r 1 -n troubleshoot /troubleshoot std_msgs/msg/String '{"data":"
     - on the robot `sockperf server -i 224.18.7.81 -p 5001`
     - on the Terminal `sockperf ping-pong -i 224.18.7.81 -p 5001 -m 16384 -t 10 --pps=max`
   - if sockperf reports a failure
-    - tcpdump -v igmp
+    - `tcpdump -i <INTERFACE> -qtp '(ether multicast)'`
+    - `tcpdump -v igmp`
 - Firewall: UDP ports 7400–7500 must be open bidirectionally (DDS discovery uses 7400 for SPDP). Also TCP/UDP for user traffic, typically 7412+ depending on participant count
 
 ## 2. Display topics with rqt on the RQ-Terminal
