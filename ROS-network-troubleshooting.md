@@ -16,6 +16,7 @@ Find the connected networks with
 ip route show | egrep -v 'default|docker0| zt'
 ```
 If only one route is displayed, the other host must be connected to that same network. If both hosts are connected to more than one of the same networks, disconnect at least one host from all but one of the common networks. Use nmtui to temporarily deactivate a network or physically disconnect the network's cable.
+
 3. **ROS_DOMAIN_ID must be set the same on both hosts**
 ```
 export ROS_DOMAIN_ID=##
@@ -27,12 +28,36 @@ On each host
 ping <OTHER_HOST_IPv4>
 ping <OTHER_HOST_IPv6>
 ```
-5. **Multicast traffic must be allowed**
+5. **UDP and TCP traffic allowed**
 
-Each host must be connected to the Internet, to install a new software package.
+Ports 7400–7500 must be allowed, bidirectionally, between the two hosts.
 ```
-sudo apt install socat
+sudo apt install netcat-openbsd socat
 ```
+On the robot
+```
+netcat -u -l -p 7400
+netcat -u -l -p 7412
+```
+and on the other host
+```
+echo "ROS test for UDP 7400" | netcat -u <ROBOT_IP> 7400
+echo "ROS test for UDP 7412" | netcat -u <ROBOT_IP> 7412
+```
+
+6. **Broadcast traffic allowed**
+
+On the robot
+```
+socat UDP-RECVFROM:7400,broadcast,fork -
+```
+and on the other host
+```
+echo "ROS broadcast 7400" | socat - UDP-DATAGRAM:<NETWORK_BROADCAST_IP>:7400,broadcast
+```
+
+7. **Multicast traffic must be allowed**
+
 Then, on the robot where the ROS nodes are running (such as the Roboquest application)
 ```
 socat UDP4-RECVFROM:4321,ip-add-membership=239.255.0.1:<INTERFACE>,fork -
