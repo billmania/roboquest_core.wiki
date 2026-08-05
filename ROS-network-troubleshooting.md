@@ -35,10 +35,10 @@ sudo apt install socat
 ```
 Then, on the robot where the ROS nodes are running (such as the Roboquest application)
 ```
-socat UDP4-RECVFROM:4321,ip-add-membership=239.255.0.1:eth0,fork -
+socat UDP4-RECVFROM:4321,ip-add-membership=239.255.0.1:<INTERFACE>,fork -
 ```
 and on the other host
 ```
-echo "ROS multicast test" | socat - UDP4-DATAGRAM:239.255.0.1:4321,ip-multicast-if=<INTERFACE>
+echo "ROS multicast test" | socat STDIO UDP4-DATAGRAM:239.255.0.1:4321,range=<IP_NETWORK_CIDR>
 ```
 [Return to RQ Terminal](https://github.com/billmania/roboquest_core/wiki/Terminal-for-troubleshooting)
