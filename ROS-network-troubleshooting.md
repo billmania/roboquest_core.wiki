@@ -1,4 +1,4 @@
-# Verifying the network functionality between ROS hosts
+# Verifying ROS network functionality
 1. **Remove duplicate default routes**
 
 ```
