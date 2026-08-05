@@ -1,0 +1,1 @@
+# Verifying the network functionality between ROS hosts
