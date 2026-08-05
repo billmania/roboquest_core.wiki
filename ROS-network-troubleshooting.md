@@ -1,5 +1,6 @@
 # Verifying the network functionality between ROS hosts
 1. **Remove duplicate default routes**
+
 ```
 # verify each host has only one default route
 ip route show default
@@ -9,9 +10,10 @@ If there's more than one default route, keep only the default route to Internet 
 ip route delete default via <IP address>
 ```
 2. **The hosts must be connected to the same network**
+
 Find the connected networks with
 ```
-ip route show | egrep -v 'default|docker0'
+ip route show | egrep -v 'default|docker0| zt'
 ```
 If only one route is displayed, the other host must be connected to that same network. If both hosts are connected to more than one of the same networks, disconnect at least one host from all but one of the common networks. Use nmtui to temporarily deactivate a network or physically disconnect the network's cable.
 3. **ROS_DOMAIN_ID must be set the same on both hosts**
@@ -19,10 +21,24 @@ If only one route is displayed, the other host must be connected to that same ne
 export ROS_DOMAIN_ID=##
 ```
 4. **ICMP network traffic must be allowed between the hosts**
+
 On each host
 ```
-ping <OTHER_HOST_IP>
+ping <OTHER_HOST_IPv4>
+ping <OTHER_HOST_IPv6>
 ```
 5. **Multicast traffic must be allowed**
 
+Each host must be connected to the Internet, to install a new software package.
+```
+sudo apt install socat
+```
+Then, on the robot where the ROS nodes are running (such as the Roboquest application)
+```
+socat UDP4-RECVFROM:4321,ip-add-membership=239.255.0.1:eth0,fork -
+```
+and on the other host
+```
+echo "ROS multicast test" | socat - UDP4-DATAGRAM:239.255.0.1:4321,ip-multicast-if=<INTERFACE>
+```
 [Return to RQ Terminal](https://github.com/billmania/roboquest_core/wiki/Terminal-for-troubleshooting)
