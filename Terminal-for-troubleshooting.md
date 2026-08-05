@@ -50,5 +50,8 @@ The terminal is configured to connect via a wired Ethernet interface to an Inter
 ### ZeroTier VPN
   1. install ZeroTier client and connect to the Roboquest Troubleshooting network 9f77fc393ef87c55
 
+### Network troubleshooting
+The ROS application software uses multicast network communication. To verify the multicast functionality, use [ROS networking troubleshooting](url).
+
 ## ROS software installation
   1. Install ROS2 Humble Desktop
