@@ -73,4 +73,16 @@ and on the other host
 ```
 echo "ROS multicast test" | socat STDIO UDP4-DATAGRAM:239.255.0.1:7400
 ```
+# Administration
+
+To use a "jump house" to reach a host to which your workstation doesn't have a route, use
+```
+ssh -L 8443:<DESTINATION_HOST:443 <username>@<JUMPHOST_IP>
+```
+and then
+```
+https://<JUMPHOST_IP:8443/
+```
+
+
 [Return to RQ Terminal](https://github.com/billmania/roboquest_core/wiki/Terminal-for-troubleshooting)
