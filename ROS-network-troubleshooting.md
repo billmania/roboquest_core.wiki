@@ -1,8 +1,9 @@
 # Verifying ROS network functionality
 1. **Remove duplicate default routes**
 
+Verify each host has only one default route
 ```
-# verify each host has only one default route
+
 ip route show default
 ```
 If there's more than one default route, keep only the default route to Internet connectivity. Delete the other route with
@@ -11,7 +12,7 @@ ip route delete default via <IP address>
 ```
 2. **The hosts must be connected to the same network**
 
-Find the connected networks with
+Find each host's connected networks with
 ```
 ip route show | egrep -v 'default|docker0| zt'
 ```
@@ -19,6 +20,7 @@ If only one route is displayed, the other host must be connected to that same ne
 
 3. **ROS_DOMAIN_ID must be set the same on both hosts**
 ```
+env | grep ROS_DOMAIN
 export ROS_DOMAIN_ID=##
 ```
 4. **ICMP network traffic must be allowed between the hosts**
