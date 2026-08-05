@@ -60,10 +60,10 @@ echo "ROS broadcast 7400" | socat - UDP-DATAGRAM:<NETWORK_BROADCAST_IP>:7400,bro
 
 Then, on the robot where the ROS nodes are running (such as the Roboquest application)
 ```
-socat UDP4-RECVFROM:4321,ip-add-membership=239.255.0.1:<INTERFACE>,fork -
+socat UDP4-RECVFROM:7400,ip-add-membership=239.255.0.1:<INTERFACE>,fork -
 ```
 and on the other host
 ```
-echo "ROS multicast test" | socat STDIO UDP4-DATAGRAM:239.255.0.1:4321,range=<IP_NETWORK_CIDR>
+echo "ROS multicast test" | socat STDIO UDP4-DATAGRAM:239.255.0.1:7400
 ```
 [Return to RQ Terminal](https://github.com/billmania/roboquest_core/wiki/Terminal-for-troubleshooting)
