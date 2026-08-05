@@ -1,6 +1,28 @@
 # Verifying the network functionality between ROS hosts
-1. Remove duplicate default routes
-1. The hosts must be connected to the same network
-1. Multicast traffic must be allowed
+1. **Remove duplicate default routes**
+```
+# verify each host has only one default route
+ip route show default
+```
+If there's more than one default route, keep only the default route to Internet connectivity. Delete the other route with
+```
+ip route delete default via <IP address>
+```
+2. **The hosts must be connected to the same network**
+Find the connected networks with
+```
+ip route show | egrep -v 'default|docker0'
+```
+If only one route is displayed, the other host must be connected to that same network. If both hosts are connected to more than one of the same networks, disconnect at least one host from all but one of the common networks. Use nmtui to temporarily deactivate a network or physically disconnect the network's cable.
+3. **ROS_DOMAIN_ID must be set the same on both hosts**
+```
+export ROS_DOMAIN_ID=##
+```
+4. **ICMP network traffic must be allowed between the hosts**
+On each host
+```
+ping <OTHER_HOST_IP>
+```
+5. **Multicast traffic must be allowed**
 
 [Return to RQ Terminal](https://github.com/billmania/roboquest_core/wiki/Terminal-for-troubleshooting)
