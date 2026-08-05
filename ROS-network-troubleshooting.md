@@ -60,6 +60,8 @@ echo "ROS broadcast 7400" | socat - UDP-DATAGRAM:<NETWORK_BROADCAST_IP>:7400,bro
 
 7. **Multicast traffic must be allowed**
 
+See [ROS enable multicast](https://docs.ros.org/en/humble/How-To-Guides/Installation-Troubleshooting.html#enable-multicast)
+
 Then, on the robot where the ROS nodes are running (such as the Roboquest application)
 ```
 socat UDP4-RECVFROM:7400,ip-add-membership=239.255.0.1:<INTERFACE>,fork -
