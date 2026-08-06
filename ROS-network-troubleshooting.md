@@ -75,7 +75,7 @@ echo "ROS multicast test" | socat STDIO UDP4-DATAGRAM:239.255.0.1:7400
 ```
 # Administration
 
-## To use a "jump host" to reach a host to which your workstation doesn't have a route, use
+## To use a "jump host" for reaching a host to which your workstation doesn't have a route, use
 ```
 ssh -L 8443:<DESTINATION_HOST:443 <username>@<JUMPHOST_IP>
 ```
@@ -87,6 +87,11 @@ https://<JUMPHOST_IP:8443/
 ## Monitoring multicast traffic
 
 [Multicast with tcpdump](https://oneuptime.com/blog/post/2026-03-20-monitor-multicast-traffic-tcpdump/view)
+
+### ROS multicast traffic
+#### from rq_core
+1. <ROBOT_IP> to 239.255.0.1.32150: UDP, length 280, each second
+1. 
 
 ## To disable multicast on an interface
 ```
