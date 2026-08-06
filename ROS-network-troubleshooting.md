@@ -89,9 +89,8 @@ https://<JUMPHOST_IP:8443/
 [Multicast with tcpdump](https://oneuptime.com/blog/post/2026-03-20-monitor-multicast-traffic-tcpdump/view)
 
 ### ROS multicast traffic
-#### from rq_core
-1. <ROBOT_IP> to 239.255.0.1.32150: UDP, length 280, each second
-1. 
+#### from the ROS daemon on each host
+1. <HOST_IP> to 239.255.0.1.32150: UDP, each second 
 
 ## To disable multicast on an interface
 ```
