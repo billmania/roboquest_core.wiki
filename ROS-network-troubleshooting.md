@@ -86,7 +86,8 @@ https://<JUMPHOST_IP:8443/
 
 ## Monitoring multicast traffic
 
-[Multicast with tcpdump](https://oneuptime.com/blog/post/2026-03-20-monitor-multicast-traffic-tcpdump/view)
+* [Multicast with tcpdump](https://oneuptime.com/blog/post/2026-03-20-monitor-multicast-traffic-tcpdump/view)
+* ip maddr show dev eth0
 
 ### ROS multicast traffic
 #### from the ROS daemon on each host
