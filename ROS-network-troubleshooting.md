@@ -32,7 +32,7 @@ ping <OTHER_HOST_IPv6>
 ```
 5. **UDP and TCP traffic allowed**
 
-Ports 7400–7500 must be allowed, bidirectionally, between the two hosts.
+Ports 7400–7500 and 32150 must be allowed, bidirectionally, between the two hosts.
 ```
 sudo apt install netcat-openbsd socat
 ```
