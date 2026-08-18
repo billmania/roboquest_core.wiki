@@ -7,6 +7,6 @@ Create a WiFi connection profile on the computer.
 1. Use the SSID from the robot, which begins with "roboAP_"
 1. Use the password from the robot
 1. Set the IP address scheme to manual
-1. Assign the address 192.168.193.2
+1. Assign the address 192.168.193.2, set the netmask to 255.255.255.0, don't set a default gateway
 1. Do not set a default route
 1. Enable that connection profile
