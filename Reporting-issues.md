@@ -17,14 +17,14 @@ These are the details required to investigate an issue. The preferred option is 
 ### Collect manually
 
 1. Power the robot
-2. ssh to the robot as roboquest
-3. Execute the following, collect all the results, and send to Stephen/Bill
+1. Connect the robot to the Internet
+1. ssh to the robot as roboquest
+1. Execute the following, collect all the results, and send to Stephen/Bill
 ```
 sudo -i
 script /tmp/issue_report.txt
 
 # copy and paste starting after this comment
-date
 tail -50 /opt/updater/updater.log
 cat /opt/persist/versions.json
 cat /opt/persist/configuration.json
@@ -32,9 +32,10 @@ cat /opt/persist/rq_server.log
 cat /opt/persist/i2c/*
 cat /opt/roboquest/version
 cd /opt/docker/volumes/ros_logs/_data ; cat $(ls -1tr python3*)
+/usr/local/bin/backup.sh
 # stop copying before this line
 
 exit
 ```
-4. Copy the file /tmp/issue_report.txt back to your computer
-5. Send issue_report.txt to Stephen/Bill
+1. Copy the file /tmp/issue_report.txt back to your computer
+1. Send issue_report.txt to Stephen/Bill
