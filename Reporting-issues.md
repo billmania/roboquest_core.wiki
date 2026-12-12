@@ -32,7 +32,7 @@ cat /opt/persist/i2c/*
 cat /opt/roboquest/version
 cd /opt/docker/volumes/ros_logs/_data ; cat $(ls -1tr python3*)
 /usr/local/bin/backup.sh
-# stop copying before this line
+# stop copying before this comment
 
 exit
 ```
