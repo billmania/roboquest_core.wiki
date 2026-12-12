@@ -27,10 +27,10 @@ script /tmp/issue_report.txt
 # copy and paste starting after this comment
 tail -50 /opt/updater/updater.log
 cat /opt/persist/versions.json
-cat /opt/persist/rq_server.log
+tail -100 /opt/persist/rq_server.log
 cat /opt/persist/i2c/*
 cat /opt/roboquest/version
-cd /opt/docker/volumes/ros_logs/_data ; cat $(ls -1tr python3*)
+cd /opt/docker/volumes/ros_logs/_data ; cat $(ls -1tr python3* | tail -3)
 /usr/local/bin/backup.sh
 # stop copying before this comment
 
