@@ -27,7 +27,6 @@ script /tmp/issue_report.txt
 # copy and paste starting after this comment
 tail -50 /opt/updater/updater.log
 cat /opt/persist/versions.json
-cat /opt/persist/configuration.json
 cat /opt/persist/rq_server.log
 cat /opt/persist/i2c/*
 cat /opt/roboquest/version
@@ -37,5 +36,5 @@ cd /opt/docker/volumes/ros_logs/_data ; cat $(ls -1tr python3*)
 
 exit
 ```
-1. Copy the file /tmp/issue_report.txt back to your computer
+5. Copy the file /tmp/issue_report.txt back to your computer
 1. Send issue_report.txt to Stephen/Bill
