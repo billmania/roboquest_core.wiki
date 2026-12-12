@@ -22,6 +22,7 @@ These are the details required to investigate an issue. The preferred option is 
 ```
 sudo -i
 script /tmp/issue_report.txt
+
 date
 tail -50 /opt/updater/updater.log
 cat /opt/persist/versions.json
@@ -29,7 +30,7 @@ cat /opt/persist/configuration.json
 cat /opt/persist/rq_server.log
 cat /opt/persist/i2c/*
 cat /opt/roboquest/version
-cd /opt/docker/volumes/ros_log/_data ; cat $(ls -1tr python3*)
+cd /opt/docker/volumes/ros_logs/_data ; cat $(ls -1tr python3*)
 exit
 ```
 4. Copy the file /tmp/issue_report.txt back to your computer
