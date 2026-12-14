@@ -1,4 +1,6 @@
-**Drive motor troubleshooting**
+# Drive motor troubleshooting
+
+## Software control
 
 How to either prove the functionality of the drive motors or confirm the drive sub-system isn't working correctly.
 
@@ -50,3 +52,23 @@ ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":
 17. Reconnect the browser to the RQ UI
 18. Use the RQ UI joystick widget to spin the drive motors
 19. Verify each track spins in the correct direction
+
+## Console
+
+The motor controller board has a UART header and can give some status information about the motor controller board. It provides Gnd, Tx, and Rx and the pins are labeled on the underside of the board. The firmware version isn't identified on the board. The only way to confirm the version is to connect to the UART and power the motor controller.
+
+Using a DSD Tech SH-U09F USB-to-FTDI dongle
+
+1. Configure the dongle for 3.3V
+1. Connect its GND to the UART GND
+1. Connect its Tx to the UART Rx
+1. Connect its Rx to the UART Tx
+
+The UART is only active when the motor contoller is powered.
+
+### v4 firmware
+
+Set the serial protocol to 115,200 bps, 8 data bits, 1 stop bit, and no parity. Each time the motor controller board is powered, the string "RoboQuest Motor Controller v4" is written to the UART.
+
+### v6 firmware
+
