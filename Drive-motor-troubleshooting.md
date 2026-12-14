@@ -53,7 +53,7 @@ ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":
 18. Use the RQ UI joystick widget to spin the drive motors
 19. Verify each track spins in the correct direction
 
-## Console
+## Status and control UART
 
 The motor controller board has a UART header and can give some status information about the motor controller board. It provides Gnd, Tx, and Rx and the pins are labeled on the underside of the board. The firmware version isn't identified on the board. The only way to confirm the version is to connect to the UART and power the motor controller.
 
