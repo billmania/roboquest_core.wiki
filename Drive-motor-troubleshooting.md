@@ -72,3 +72,4 @@ Set the serial protocol to 115,200 bps, 8 data bits, 1 stop bit, and no parity. 
 
 ### v6 firmware
 
+Set the serial protocol to 250,000 bps, 8 data bits, 1 stop bit, and no parity. Bear in mind, not all FTDI dongles and not all FTDI dongles can manage this bit rate.
