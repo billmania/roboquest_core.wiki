@@ -55,7 +55,7 @@ ros2 topic pub /cmd_vel geometry_msgs/msg/TwistStamped '{"twist":{"linear":{"x":
 
 ## Status and control UART
 
-The motor controller board has a UART header and can give some status information about the motor controller board. It provides Gnd, Tx, and Rx and the pins are labeled on the underside of the board. The firmware version isn't identified on the board. The only way to confirm the version is to connect to the UART and power the motor controller.
+The motor controller board has a UART header which can provide some status information. The UART has three pins: Gnd, Tx, and Rx, and the pins are labeled on the underside of the board. The firmware version isn't shown on the board. The only way to confirm the version is to connect to the UART and power the motor controller.
 
 Using a DSD Tech SH-U09F USB-to-FTDI dongle
 
@@ -64,7 +64,7 @@ Using a DSD Tech SH-U09F USB-to-FTDI dongle
 1. Connect its Tx to the UART Rx
 1. Connect its Rx to the UART Tx
 
-The UART is only active when the motor contoller is powered.
+The UART is only active when the motor controller is powered.
 
 ### v4 firmware
 
