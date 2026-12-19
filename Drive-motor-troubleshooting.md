@@ -73,3 +73,25 @@ Set the serial protocol to 115,200 bps, 8 data bits, 1 stop bit, and no parity. 
 ### v6 firmware
 
 Set the serial protocol to 250,000 bps, 8 data bits, 1 stop bit, and no parity. Bear in mind, not all FTDI dongles and not all FTDI dongles can manage this bit rate.
+
+## Bypass Roboquest software
+
+```
+sudo apt install gpiod i2c-tools
+```
+
+### Firmware v5
+```
+# power the motor controller board
+gpioset -c gpiochip0 GPIO17=1
+Ctl-C
+
+i2cget -y 6 0x53 0x02 i 1
+# should print 0x05
+
+# to command both drive motors on I2C bus 6, device address 0x53
+i2ctransfer -v -y 6 w5@0x53 0x03 0x20 0x00 0x00 0x00 w5@0x53 0x04 0x10 0x00 0x00 0x00
+i2ctransfer -v -y 6 w5@0x53 0x03 0x00 0x00 0x00 0x00 w5@0x53 0x00 0x00 0x00 0x00 0x00
+
+gpioset -c gpiochip0 GPIO17=0
+```
